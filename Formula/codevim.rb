@@ -1,8 +1,8 @@
 class Codevim < Formula
   desc "Terminal code editor with JetBrains-style shortcuts and refactorings"
   homepage "https://github.com/afraprg/codevim"
-  url "https://github.com/afraprg/codevim/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "4a94b2cbf3e12d4f79078b61c9b62434c5d379563be559a09e76e85146a265ab"
+  url "https://github.com/afraprg/codevim/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "c54628cf468983638183f2ef8fc605894bd875b6ac1ca14f7b718984ef11f93c"
   license "MIT"
   head "https://github.com/afraprg/codevim.git", branch: "main"
 
